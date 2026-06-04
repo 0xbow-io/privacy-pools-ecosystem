@@ -1,0 +1,27 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Privacy Pools ecosystem project",
+  "description": "One project entry. Add one JSON file per project under projects/.",
+  "type": "object",
+  "required": ["name", "url", "description", "category", "chains"],
+  "additionalProperties": false,
+  "properties": {
+    "name": { "type": "string", "minLength": 1, "maxLength": 60 },
+    "url": { "type": "string", "format": "uri" },
+    "description": { "type": "string", "minLength": 1, "maxLength": 280 },
+    "category": {
+      "enum": ["wallet", "defi", "privacy", "sdk", "analytics", "payments", "tools", "infrastructure"]
+    },
+    "chains": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "minItems": 1
+    },
+    "status": { "enum": ["live", "building", "announced"], "default": "live" },
+    "logoText": { "type": "string", "minLength": 1, "maxLength": 2 },
+    "repoUrl": { "type": "string", "format": "uri" },
+    "testnetUrl": { "type": "string", "format": "uri" },
+    "twitter": { "type": "string", "format": "uri" },
+    "experimental": { "type": "boolean", "default": false }
+  }
+}

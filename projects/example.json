@@ -1,0 +1,11 @@
+{
+  "name": "Acme Wallet",
+  "url": "https://acme.example",
+  "description": "Example entry — a self-custodial wallet with native Privacy Pools transfers. Copy this file to projects/your-project.json and replace every field.",
+  "category": "wallet",
+  "chains": ["Ethereum"],
+  "status": "live",
+  "logoText": "A",
+  "repoUrl": "https://github.com/acme/wallet",
+  "twitter": "https://x.com/acme"
+}
