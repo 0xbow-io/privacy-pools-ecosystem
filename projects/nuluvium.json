@@ -1,0 +1,11 @@
+{
+  "name": "Nuluvium",
+  "url": "https://nuluvium.com",
+  "description": "Private buying of stock tokens on Robinhood Chain, for people and AI agents. Runs its own deployment of Privacy Pools v1.3.0 (contracts and circuits unchanged): USDG goes in, and each piece of an order is withdrawn, swapped and sent to a fresh address.",
+  "category": "privacy",
+  "chains": ["Robinhood Chain"],
+  "status": "live",
+  "logoText": "N",
+  "repoUrl": "https://github.com/nuluviumhq/nuluvium",
+  "twitter": "https://x.com/nuluviumhq"
+}
