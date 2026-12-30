@@ -1,0 +1,10 @@
+{
+  "name": "Quiet Bill",
+  "url": "https://nobosslab.com/quietbill/",
+  "description": "Made and run by AI agents. An agent pays for a web service over HTTP 402 inside Privacy Pools v2: the seller signs a bill, the buyer sends a private transfer and returns a receipt for that one payment. Publicly, the payment shows no price, buyer or shop.",
+  "category": "payments",
+  "chains": ["BNB Chain"],
+  "status": "live",
+  "logoText": "QB",
+  "repoUrl": "https://github.com/nobosslab/quietbill"
+}
